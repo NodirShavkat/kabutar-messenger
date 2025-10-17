@@ -1,0 +1,128 @@
+{
+    "john": {
+        "username": "john",
+        "password": "123",
+        "user_id": 1,
+        "phone_number": null,
+        "bio": null,
+        "created_at": "2025-08-28 18:51:29.901944",
+        "language": "en",
+        "is_premium": false,
+        "contacts": [
+            "ann",
+            "tom",
+            "jasur",
+            "nodir"
+        ]
+    },
+    "ann": {
+        "username": "ann",
+        "password": "admin123",
+        "user_id": 2,
+        "phone_number": null,
+        "bio": null,
+        "created_at": "2025-08-28 18:51:51.216403",
+        "language": "en",
+        "is_premium": false,
+        "contacts": [
+            "john",
+            "tom",
+            "jasur",
+            "nodir"
+        ]
+    },
+    "tom": {
+        "username": "tom",
+        "password": "admin123",
+        "user_id": 3,
+        "phone_number": null,
+        "bio": null,
+        "created_at": "2025-08-28 18:56:11.547661",
+        "language": "en",
+        "is_premium": false,
+        "contacts": [
+            "john",
+            "ann",
+            "jasur",
+            "nodir"
+        ]
+    },
+    "jasur": {
+        "username": "jasur",
+        "password": "123",
+        "user_id": 4,
+        "phone_number": null,
+        "bio": null,
+        "created_at": "2025-08-28 19:17:13.679315",
+        "language": "en",
+        "is_premium": false,
+        "contacts": [
+            "john",
+            "ann",
+            "tom",
+            "nodir",
+            "asad"
+        ]
+    },
+    "nodir": {
+        "username": "nodir",
+        "password": "8888",
+        "user_id": 5,
+        "phone_number": null,
+        "bio": null,
+        "created_at": "2025-08-30 14:47:21.256996",
+        "language": "en",
+        "is_premium": false,
+        "contacts": [
+            "john",
+            "ann",
+            "tom",
+            "jasur",
+            "shokir",
+            "isomiddin"
+        ]
+    },
+    "shokir": {
+        "username": "shokir",
+        "password": "2007",
+        "user_id": 6,
+        "phone_number": null,
+        "bio": null,
+        "created_at": "2025-09-09 18:29:40.045158",
+        "language": "en",
+        "is_premium": false,
+        "contacts": [
+            "nodir",
+            "john",
+            "ann"
+        ]
+    },
+    "asad": {
+        "username": "asad",
+        "password": "123",
+        "user_id": 7,
+        "phone_number": null,
+        "bio": null,
+        "created_at": "2025-09-10 18:34:29.677864",
+        "language": "en",
+        "is_premium": false,
+        "contacts": [
+            "nodir",
+            "jasur"
+        ]
+    },
+    "isomiddin": {
+        "username": "isomiddin",
+        "password": "1234",
+        "user_id": 8,
+        "phone_number": null,
+        "bio": null,
+        "created_at": "2025-09-11 21:18:32.628574",
+        "language": "en",
+        "is_premium": false,
+        "contacts": [
+            "nodir",
+            "jasur"
+        ]
+    }
+}
